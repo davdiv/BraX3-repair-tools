@@ -62,14 +62,9 @@ The `--debugmode --uartloglevel 0 --logchannel USB` flags add extra logging (opt
 ## Source of the stock binaries
 
 The stock `DA_BR.bin` and `preloader_k6835v1_64.bin` that this
-repository patches come from the iode-7.3 (2026-03-05) firmware
-release for the BraX3, hosted at:
+repository patches come from the [LunarOS firmware](https://mega.nz/file/UXgyTLCL#c58IjLBObpTzVyRzyE-06RxdCRbTdNAtP3EYTreVCfM) shared in [this post](https://community.braxtech.net/t/how-to-change-the-imei-number-on-your-brax3/30/13) of the Brax community forum.
 
-https://gitlab.iode.tech/ota/release/-/blob/master/brax3/iode-7.3-20260305-brax3-spflash.zip
-
-Exact SHA-256 sums of the stock binaries (extracted from the
-firmware zip's `MT6835_Android_scatter.xml` and the matching
-partition payloads):
+Exact SHA-256 sums of the stock binaries:
 
 | File | Size | SHA-256 |
 |---|---|---|
